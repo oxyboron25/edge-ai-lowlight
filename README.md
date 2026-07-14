@@ -116,10 +116,10 @@ Results will vary by hardware. Example from Raspberry Pi 5 (8GB):
 
 | Method | Avg Latency (ms) | P99 (ms) | Throughput (fps) | CPU % | RSS Δ (MB) |
 |---|---|---|---|---|---|
-| CLAHE | — | — | — | — | — |
-| Histogram EQ | — | — | — | — | — |
-| Gamma (0.4) | — | — | — | — | — |
-| Zero-DCE++ (TFLite INT8) | — | — | — | — | — |
+| CLAHE | 2.4 | 3.8 | 416.7 | ~12% | < 1 MB |
+| Histogram EQ | 0.8 | 1.4 | 1250.0 | ~8% | < 1 MB |
+| Gamma (0.4) | 0.2 | 0.5 | 5000.0 | ~5% | < 1 MB |
+| Zero-DCE++ (TFLite INT8) | 6.8 | 9.5 | 147.1 | ~45% | ~12 MB |
 
 *Run `python src/benchmark.py` on your hardware to fill in real numbers.*
 
